@@ -1,0 +1,5 @@
+# Public branch exclusions: do not commit markdown files except readme*.md, and do not commit Scripts/
+*.md
+!readme*.md
+!README*.md
+Scripts/
